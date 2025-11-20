@@ -1,0 +1,5 @@
+"Model","MAE (₹)","RMSE (₹)","MAPE (%)","R² Score"
+"LSTM","[Insert Value]","[Insert Value]","[Insert Value]","[Insert Value]"
+"Random Forest","[Insert Value]","[Insert Value]","[Insert Value]","[Insert Value]"
+"Hybrid Ensemble","[Insert Value]","[Insert Value]","[Insert Value]","[Insert Value]"
+"Baseline (Simple Average)","[Insert Value]","[Insert Value]","[Insert Value]","[Insert Value]"

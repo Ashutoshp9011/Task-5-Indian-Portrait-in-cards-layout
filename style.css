@@ -1,0 +1,70 @@
+@font-face {
+    font-family: pandey;
+    src: url(./KaivalyaIkiikocom-0Wy9r.otf);
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    height:100%;
+    width:100%;
+}
+#riya{
+    height:15%;
+    width:100%;
+    background-color: rgb(158, 220, 225);
+    color:rgb(14, 14, 14);
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-family: pandey;
+}
+#ashu{
+    height:102%;
+    width:100%;
+    background-color:rgb(158, 220, 225);
+    padding: 70px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.card{
+    height:350px;
+    width:250px;
+    background-color:#EACFB7;
+    border-radius: 15px;
+    box-shadow: -10px 10px 20px black ;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.card img{
+    height:230px;
+    width:230px;
+    border-radius: 15px;
+    object-fit:cover;
+}
+.card p{
+    font-size: 17px;
+    font-weight: 500;
+    padding-left:20px;
+}
+.card button {
+    border-radius: 20px;
+    border:none;
+    background-color:rgb(0, 200, 255);
+   font-weight: 600;
+   cursor: pointer;
+   padding: 10px 20px;
+   color:white;
+   border:2px solid ; 
+}
+ .card button:hover{
+    background-color:transparent;
+    color: black;
+}
