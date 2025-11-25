@@ -11,11 +11,11 @@
 html,body{
     height:100%;
     width:100%;
+      background-color: rgba(236, 239, 139, 0.214);
 }
 #riya{
     height:15%;
     width:100%;
-    background-color: rgb(158, 220, 225);
     color:rgb(14, 14, 14);
     display:flex;
     align-items: center;
@@ -26,7 +26,6 @@ html,body{
 #ashu{
     height:102%;
     width:100%;
-    background-color:rgb(158, 220, 225);
     padding: 70px;
     display: flex;
     gap: 40px;
